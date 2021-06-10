@@ -2,7 +2,9 @@
 
 ## Connecting the Gamepad
 
-The LED Table is controlled by the teal 8BitDo gamepad. If the gamepad has a solid blue light on the bottom, the gamepad is already connected to the table. If there is no light, press the `Start` button and wait for the gamepad light to turn solid blue.
+The LED Table is controlled by the teal gamepad. If the gamepad has a solid blue light on the bottom, the gamepad is already connected to the table. 
+
+If there is no light, press the `Start` button and wait for the gamepad light to turn solid blue.
 
 ## General Controls
 
@@ -32,7 +34,19 @@ The `Main Menu` contains 6 different options/modes to choose from:
 
 ## Snake
 
-When selecting the `Snake` option, you will come to a "Select Difficulty Menu" with a cursor and 4 options. These options are difficulty levels (left/green = easiest, right/black = hardest). The `Left` and `Right` arrow keys control the cursor and the `A Button` starts the game with the selected difficulty level.
+When selecting the `Snake` option, you will come to a "Select Difficulty Menu" with a cursor and 4 options. These options are difficulty levels:
+* **Green**: Easy 
+* **Yellow**: Medium
+* **Red**: Hard
+* **Black**: Expert
+
+The `Left` and `Right` arrow keys control the cursor and the `A Button` starts the game with the selected difficulty level.
+
+Once the game starts, you control the head of the snake with the arrow keys. 
+
+The goal is to eat as many apples (red square) as you can. For each apple you eat you gain 1 point. 
+
+The game ends when you run into any of the walls (edge of the table) or yourself (any green square).
 
 ### Snake Controls
 
@@ -43,3 +57,12 @@ When selecting the `Snake` option, you will come to a "Select Difficulty Menu" w
 ## Tetris
 
 When selecting the `Tetris` option, the Tetris game will automatically start.
+
+### Tetris Controls
+
+* **Left & Right Arrow Keys**: Move current piece left/right
+* **Down Arrow Key**: Move current piece down
+* **Up Arrow Key**: Change rotation of current piece
+* **A Button**: Change rotation of current piece
+* **X Button**: Lock current piece in place at bottom
+* **B Button**: Return to "Main Menu"
